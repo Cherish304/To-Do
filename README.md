@@ -56,4 +56,4 @@ build/To-Do.app/Contents/MacOS/todo add --parent '<主任务 UUID>' "收集进�
 
 ## 许可
 
-To-Do 基于 [techuila/top-notch 的 5a9d171 版本](https://github.com/techuila/top-notch/commit/5a9d171ee719c2f87c395bbe04b66f11a83637be) 开发。项目采用 [MIT License](LICENSE)，保留上游版权声明。
+To-Do 基于 [techuila/top-notch](https://github.com/techuila/top-notch) 开发。项目采用 [MIT License](LICENSE)，保留上游版权声明。
