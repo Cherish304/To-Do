@@ -4,7 +4,7 @@
 
 **macOS 26+ · Swift 6.2+ · MIT**
 
-![To-Do 展开的待办面板，展示主任务、子任务和折叠的已完成分区](docs/screenshots/tasks.png)
+<img src="docs/screenshots/tasks.png" alt="To-Do 展开的待办面板，展示主任务、子任务和折叠的已完成分区" width="560">
 
 ## 能做什么
 
