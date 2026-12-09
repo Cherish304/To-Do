@@ -1,8 +1,12 @@
 # To-Do
 
+简体中文 · [English (US)](README.en-US.md)
+
 把待办、笔记和临时文件放在 Mac 刘海里。鼠标移到刘海即可展开，也可以从菜单栏打开。To-Do 使用 SwiftUI 和 AppKit，数据保存在本机。
 
-**macOS 26+ · Swift 6.2+ · MIT**
+**macOS 26+ · MIT**
+
+[下载 macOS 安装包](https://github.com/Cherish304/To-Do/releases/download/v0.3.1/To-Do-0.3.1-macOS-universal.dmg) · [产品介绍](docs/product.md)
 
 <img src="docs/screenshots/tasks.png" alt="To-Do 展开的待办面板，展示主任务、子任务和折叠的已完成分区" width="560">
 
@@ -17,7 +21,27 @@
 | **休息提醒** | 连续活动约 20 分钟后提醒远眺。根据系统输入空闲时长判断是否完成休息。 |
 | **命令行** | Codex、Claude Code 或本地脚本可通过 `todo` 写入任务和子任务。 |
 
-[产品介绍与截图](docs/product.md)
+## 产品截图
+
+### 完成日历
+
+<img src="docs/screenshots/activity.png" alt="按日期着色的完成日历，右侧列出选中日期的任务" width="560">
+
+### 休息看板
+
+<img src="docs/screenshots/rest.png" alt="休息看板显示今日完成休息次数、提醒次数和当前状态" width="560">
+
+### 设置
+
+<img src="docs/screenshots/settings.png" alt="设置页的语言切换、归档期限和 GitHub 项目入口" width="560">
+
+截图使用示例数据。
+
+## 下载安装
+
+从 [GitHub Releases](https://github.com/Cherish304/To-Do/releases/tag/v0.3.1) 下载 `.dmg`，打开后把 **To-Do** 拖到 **应用程序** 文件夹，再从那里启动。安装包包含 Apple Silicon 和 Intel 两种架构，要求 macOS 26 或更新版本。安装无需 Xcode 或 Swift 工具链。
+
+该安装包使用临时签名，尚未经过 Apple 公证，首次打开时 macOS 可能提示无法验证开发者。[Apple 支持说明](https://support.apple.com/zh-cn/102445)
 
 ## 从源码运行
 
